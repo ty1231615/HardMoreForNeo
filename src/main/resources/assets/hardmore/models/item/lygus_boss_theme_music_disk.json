@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/template_music_disc",
+  "textures": {
+    "layer0": "hardmore:item/lygus_boss_theme_music_disk"
+  }
+}

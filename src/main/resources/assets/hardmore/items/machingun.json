@@ -1,0 +1,9 @@
+{
+  "model": {
+    "type": "minecraft:special",
+    "base": "hardmore:item/machingun",
+    "model": {
+      "type": "geckolib:geckolib"
+    }
+  }
+}

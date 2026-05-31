@@ -1,0 +1,35 @@
+{
+  "description": {
+    "translate": "enchantment.hardmore.toughness_reduction_art"
+  },
+  "supported_items": "#minecraft:enchantable/weapon",
+  "primary_items": "#minecraft:enchantable/weapon",
+  "weight": 2,
+  "max_level": 3,
+  "min_cost": {
+    "base": 25,
+    "per_level_above_first": 15
+  },
+  "max_cost": {
+    "base": 75,
+    "per_level_above_first": 15
+  },
+  "anvil_cost": 8,
+  "slots": [
+    "mainhand"
+  ],
+  "effects": {
+    "minecraft:attributes": [
+      {
+        "attribute": "hardmore:toughness_reduction_bonus",
+        "amount": {
+          "type": "minecraft:linear",
+          "base": 0.05,
+          "per_level_above_first": 0.2
+        },
+        "operation": "add_value",
+        "id": "hardmore:enchantment_toughness_reduction_art"
+      }
+    ]
+  }
+}

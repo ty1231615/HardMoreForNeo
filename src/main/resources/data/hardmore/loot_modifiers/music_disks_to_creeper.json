@@ -1,0 +1,33 @@
+{
+  "type": "hardmore:add_music_disk",
+  "conditions": [
+    {
+      "condition": "minecraft:entity_properties",
+      "entity": "this",
+      "predicate": {
+        "type": "minecraft:creeper"
+      }
+    },
+    {
+      "condition": "minecraft:random_chance",
+      "chance": 0.05
+    }
+  ],
+  "items": [
+    "hardmore:starlight_echo_music_disk",
+    "hardmore:frozen_tides_music_disk",
+    "hardmore:proi_proi_music_disk",
+    "hardmore:lygus_boss_theme_music_disk",
+    "hardmore:flame_reaver_dawn_denied_music_disk",
+    "hardmore:flame_reaver_of_the_deepest_dark_music_disk",
+    "hardmore:flares_of_the_blazing_sun_music_disk",
+    "hardmore:da_capo_music_disk",
+    "hardmore:zzz_endless_construction_days_music_disk",
+    "hardmore:original_me_music_disk",
+    "hardmore:original_me_first_take_music_disk",
+    "hardmore:zzz_noise_reduction_test_music_disk",
+    "hardmore:aquila_the_sky_titan_music_disk",
+    "hardmore:rebirth_music_disk",
+    "hardmore:agony_converging_into_river_music_disk"
+  ]
+}

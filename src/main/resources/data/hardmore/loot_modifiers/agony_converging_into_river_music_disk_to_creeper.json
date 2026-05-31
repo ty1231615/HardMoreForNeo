@@ -1,0 +1,17 @@
+﻿{
+    "conditions":  [
+                       {
+                           "condition":  "minecraft:entity_properties",
+                           "entity":  "this",
+                           "predicate":  {
+                                             "type":  "minecraft:creeper"
+                                         }
+                       },
+                       {
+                           "condition":  "minecraft:random_chance",
+                           "chance":  0.02
+                       }
+                   ],
+    "item":  "hardmore:agony_converging_into_river_music_disk",
+    "type":  "hardmore:add_item"
+}

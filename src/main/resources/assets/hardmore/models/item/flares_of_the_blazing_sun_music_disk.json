@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/template_music_disc",
+  "textures": {
+    "layer0": "hardmore:item/flares_of_the_blazing_sun_music_disk"
+  }
+}

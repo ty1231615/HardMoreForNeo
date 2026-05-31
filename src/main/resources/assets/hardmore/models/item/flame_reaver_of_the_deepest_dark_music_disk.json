@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/template_music_disc",
+  "textures": {
+    "layer0": "hardmore:item/flame_reaver_of_the_deepest_dark_music_disk"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/template_music_disc",
+  "textures": {
+    "layer0": "hardmore:item/da_capo_music_disk"
+  }
+}

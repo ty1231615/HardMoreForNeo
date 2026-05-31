@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/template_music_disc",
+  "textures": {
+    "layer0": "hardmore:item/agony_converging_into_river_music_disk"
+  }
+}
